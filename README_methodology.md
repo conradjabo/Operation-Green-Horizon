@@ -7,8 +7,8 @@ you'd rather write code or click layers.
 
 | | Reproducible / automatable | Easy to read & tweak visually |
 |---|---|---|
-| **Notebook** (`kigali_arable_land_v2.ipynb`) | ✅ | ⚠️ needs GEE setup |
-| **QGIS** (below) | ⚠️ manual | ✅ point-and-click |
+| **Notebook** (`kigali_arable_land_v2.ipynb`) |  |  needs GEE setup |
+| **QGIS** (below) |  manual |  point-and-click |
 
 ---
 
